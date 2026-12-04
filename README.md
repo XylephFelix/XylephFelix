@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi+there!+Welcome+to+my+profile+%F0%9F%91%8B;I+love+coding+and+databases;I+enjoy+solving+complex+problems" alt="Hi there! I love coding, databases, and solving complex problems." />
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:markxylephfelix@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=markxylephfelix@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
 
 </div>
@@ -47,7 +47,7 @@ I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database manage
 
 ## 📫 Contact Me
 
-- 📧 **Email:** [markxylephfelix@gmail.com](mailto:markxylephfelix@gmail.com)
+- 📧 **Email:** [markxylephfelix@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=markxylephfelix@gmail.com)
 - 💼 **LinkedIn:** [Mark Xyleph Felix](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
 
 <div align="center">
