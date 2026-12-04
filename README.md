@@ -16,16 +16,6 @@
 
 I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database management**. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I entered the BS Information Technology program.
 
-```java
-public class MarkXyleph {
-    String course     = "BS Information Technology";
-    String school     = "New Era University";
-    String[] code     = {"Java", "JavaScript", "HTML"};
-    String database   = "IBM DB2 Cloud";
-    String[] tools    = {"Lucidchart", "Eclipse"};
-}
-```
-
 ## 🎓 Education
 
 | 🏫 School | 📘 Program | 📅 Years |
