@@ -1,23 +1,59 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mark%20Xyleph%20C.%20Felix&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BS%20Information%20Technology%20Student&descAlignY=60&descSize=18" width="100%" alt="Mark Xyleph C. Felix, BS Information Technology Student" />
 
-## About Me
-I am Mark Xyleph C. Felix, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi+there!+Welcome+to+my+profile+%F0%9F%91%8B;I+love+coding+and+databases;I+enjoy+solving+complex+problems" alt="Hi there! I love coding, databases, and solving complex problems." />
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:markxylephfelix@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database management**. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I entered the BS Information Technology program.
 
 ## 🎓 Education
-- **BS Information Technology**  
-  New Era University  
-  2021 - Present
+
+| 🏫 School | 📘 Program | 📅 Years |
+|:--|:--|:--:|
+| New Era University | **BS Information Technology** | 2021 – Present |
 
 ## 📜 Certifications
-- [NoSQL and DBaaS 101](https://courses.cognitiveclass.ai/certificates/829d2ef456354db1b8fb108936916597)
-- [Sololearn Data Analytic With AI](https://www.sololearn.com/certificates/CC-WM1JQIHG)
 
+| 🏅 Certificate | 🔗 Link |
+|:--|:--:|
+| NoSQL and DBaaS 101 | [View Certificate](https://courses.cognitiveclass.ai/certificates/829d2ef456354db1b8fb108936916597) |
+| Sololearn Data Analytic With AI | [View Certificate](https://www.sololearn.com/certificates/CC-WM1JQIHG) |
 
-## 🛠 Skill Sets
-- **Programming:** Java, JavaScript  
-- **Databases:** IBM DB2 Cloud  
-- **Tools:** Lucidchart, Eclipse, HTML  
+## 🛠️ Skill Set
+
+**💻 Programming**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**🗄️ Databases**
+
+![IBM Db2](https://img.shields.io/badge/IBM%20Db2%20Cloud-052FAD?style=for-the-badge)
+
+**🧰 Tools**
+
+![Lucidchart](https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logo=lucid&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ## 📫 Contact Me
-- Email: markxylephfelix@gmail.com
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
+
+- 📧 **Email:** [markxylephfelix@gmail.com](mailto:markxylephfelix@gmail.com)
+- 💼 **LinkedIn:** [Mark Xyleph Felix](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
+
+<div align="center">
+
+⭐ *Thanks for visiting my profile!* ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="" />
+
+</div>
