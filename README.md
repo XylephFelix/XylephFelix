@@ -12,34 +12,34 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database management**. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I entered the BS Information Technology program.
 
 ## 🎓 Education
 
-| 🏫 School | 📘 Program | 📅 Years |
+|  School |  Program |  Years |
 |:--|:--|:--:|
 | New Era University | **BS Information Technology** | 2021 – Present |
 
-## 📜 Certifications
+##  Certifications
 
-| 🏅 Certificate | 🔗 Link |
+|  Certificate |  Link |
 |:--|:--:|
 | NoSQL and DBaaS 101 | [View Certificate](https://courses.cognitiveclass.ai/certificates/829d2ef456354db1b8fb108936916597) |
 | Sololearn Data Analytic With AI | [View Certificate](https://www.sololearn.com/certificates/CC-WM1JQIHG) |
 
-## 🛠️ Skill Set
+##  Skill Set
 
 <div align="center">
 
-| 💻 Programming & Markup | 🗄️ Database | 🧰 Tools |
+|  Programming & Markup |  Database |  Tools |
 |:--:|:--:|:--:|
 | <img src="https://skillicons.dev/icons?i=java,js,html" alt="Java, JavaScript, HTML" /> | <img src="https://img.shields.io/badge/IBM%20Db2%20Cloud-052FAD?style=for-the-badge" alt="IBM Db2 Cloud" /> | <img src="https://skillicons.dev/icons?i=eclipse" alt="Eclipse" /> <br> <img src="https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logo=lucid&logoColor=white" alt="Lucidchart" /> |
 
 </div>
 
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
 
@@ -47,10 +47,10 @@ I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database manage
 
 </div>
 
-## 📫 Contact Me
+##  Contact Me
 
-- 📧 **Email:** [markxylephfelix@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=markxylephfelix@gmail.com)
-- 💼 **LinkedIn:** [Mark Xyleph Felix](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
+-  **Email:** [markxylephfelix@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=markxylephfelix@gmail.com)
+-  **LinkedIn:** [Mark Xyleph Felix](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
 
 <div align="center">
 
