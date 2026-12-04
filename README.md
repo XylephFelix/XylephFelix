@@ -6,6 +6,7 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=markxylephfelix@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mark-xyleph-felix-560985407/)
+![Profile Views](https://komarev.com/ghpvc/?username=XylephFelix&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS)
 
 </div>
 
@@ -14,6 +15,16 @@
 ## 👨‍💻 About Me
 
 I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database management**. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I entered the BS Information Technology program.
+
+```java
+public class MarkXyleph {
+    String course     = "BS Information Technology";
+    String school     = "New Era University";
+    String[] code     = {"Java", "JavaScript", "HTML"};
+    String database   = "IBM DB2 Cloud";
+    String[] tools    = {"Lucidchart", "Eclipse"};
+}
+```
 
 ## 🎓 Education
 
@@ -30,20 +41,21 @@ I am **Mark Xyleph C. Felix**, with a flair for **coding** and **database manage
 
 ## 🛠️ Skill Set
 
-**💻 Programming**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| 💻 Programming & Markup | 🗄️ Database | 🧰 Tools |
+|:--:|:--:|:--:|
+| <img src="https://skillicons.dev/icons?i=java,js,html" alt="Java, JavaScript, HTML" /> | <img src="https://img.shields.io/badge/IBM%20Db2%20Cloud-052FAD?style=for-the-badge" alt="IBM Db2 Cloud" /> | <img src="https://skillicons.dev/icons?i=eclipse" alt="Eclipse" /> <br> <img src="https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logo=lucid&logoColor=white" alt="Lucidchart" /> |
 
-**🗄️ Databases**
+</div>
 
-![IBM Db2](https://img.shields.io/badge/IBM%20Db2%20Cloud-052FAD?style=for-the-badge)
+## 📊 GitHub Activity
 
-**🧰 Tools**
+<div align="center">
 
-![Lucidchart](https://img.shields.io/badge/Lucidchart-F96B13?style=for-the-badge&logo=lucid&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=XylephFelix&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ## 📫 Contact Me
 
